@@ -39,7 +39,7 @@
     "@better-auth/drizzle-adapter": "1.7.13",
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.4.2",
-    "better-auth": "1.7.13",
+    "better-auth": "1.7.16",
     "drizzle-orm": "^0.45.4",
     "hono": "^4.13.13",
     "react": "^19.3.1",
